@@ -20,18 +20,18 @@ Motion UI Studio is a small browser tool for building mobile screens out of part
 No sign-up. No install. No server. It runs entirely in your browser.
 
 <p align="center">
-  <a href="https://github.com/exodusssss7/motion-ui-studio/raw/main/docs/clips/drag-buttons.mp4"><img src="docs/clips/drag-buttons.jpg" alt="Drag a button onto the phone" width="760" /></a><br />
-  <sub>Drag a button onto the phone. <a href="https://github.com/exodusssss7/motion-ui-studio/raw/main/docs/clips/drag-buttons.mp4">Download the MP4</a></sub>
+  <img src="docs/clips/drag-buttons.gif" alt="Drag a button onto the phone" width="760" /><br />
+  <sub>Drag a button onto the phone.</sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/exodusssss7/motion-ui-studio/raw/main/docs/clips/build-a-screen.mp4"><img src="docs/clips/build-a-screen.jpg" alt="Build a screen" width="760" /></a><br />
-  <sub>Build a screen. <a href="https://github.com/exodusssss7/motion-ui-studio/raw/main/docs/clips/build-a-screen.mp4">Download the MP4</a></sub>
+  <img src="docs/clips/build-a-screen.gif" alt="Build a screen" width="760" /><br />
+  <sub>Build a screen.</sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/exodusssss7/motion-ui-studio/raw/main/docs/clips/preview-element.mp4"><img src="docs/clips/preview-element.jpg" alt="Preview an element" width="760" /></a><br />
-  <sub>Preview an element. <a href="https://github.com/exodusssss7/motion-ui-studio/raw/main/docs/clips/preview-element.mp4">Download the MP4</a></sub>
+  <img src="docs/clips/preview-element.gif" alt="Preview an element" width="760" /><br />
+  <sub>Preview an element.</sub>
 </p>
 
 <p align="center">
