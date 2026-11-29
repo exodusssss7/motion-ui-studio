@@ -20,15 +20,18 @@ Motion UI Studio is a small browser tool for building mobile screens out of part
 No sign-up. No install. No server. It runs entirely in your browser.
 
 <p align="center">
-  <video src="https://github.com/exodusssss7/motion-ui-studio/raw/main/docs/clips/drag-buttons.mp4" width="760" controls muted loop playsinline></video>
+  <a href="https://github.com/exodusssss7/motion-ui-studio/raw/main/docs/clips/drag-buttons.mp4"><img src="docs/clips/drag-buttons.jpg" alt="Drag a button onto the phone" width="760" /></a><br />
+  <sub>Drag a button onto the phone. <a href="https://github.com/exodusssss7/motion-ui-studio/raw/main/docs/clips/drag-buttons.mp4">Download the MP4</a></sub>
 </p>
 
 <p align="center">
-  <video src="https://github.com/exodusssss7/motion-ui-studio/raw/main/docs/clips/build-a-screen.mp4" width="760" controls muted loop playsinline></video>
+  <a href="https://github.com/exodusssss7/motion-ui-studio/raw/main/docs/clips/build-a-screen.mp4"><img src="docs/clips/build-a-screen.jpg" alt="Build a screen" width="760" /></a><br />
+  <sub>Build a screen. <a href="https://github.com/exodusssss7/motion-ui-studio/raw/main/docs/clips/build-a-screen.mp4">Download the MP4</a></sub>
 </p>
 
 <p align="center">
-  <video src="https://github.com/exodusssss7/motion-ui-studio/raw/main/docs/clips/preview-element.mp4" width="760" controls muted loop playsinline></video>
+  <a href="https://github.com/exodusssss7/motion-ui-studio/raw/main/docs/clips/preview-element.mp4"><img src="docs/clips/preview-element.jpg" alt="Preview an element" width="760" /></a><br />
+  <sub>Preview an element. <a href="https://github.com/exodusssss7/motion-ui-studio/raw/main/docs/clips/preview-element.mp4">Download the MP4</a></sub>
 </p>
 
 <p align="center">
