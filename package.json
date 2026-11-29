@@ -1,0 +1,42 @@
+{
+  "name": "motion-ui-studio",
+  "version": "1.0.0",
+  "description": "Design phone screens from 200+ animated UI parts. Export HTML+CSS, JSON or an AI prompt.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "deploy": "bash scripts/deploy.sh"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.32",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^4.7.0",
+    "typescript": "^5.9.3",
+    "vite": "^5.4.21"
+  },
+  "private": true,
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/exodusssss7/motion-ui-studio.git"
+  },
+  "homepage": "https://exodusssss7.github.io/motion-ui-studio/",
+  "keywords": [
+    "ui",
+    "animation",
+    "css",
+    "react",
+    "design-tool",
+    "ui-components",
+    "motion",
+    "vite",
+    "typescript",
+    "no-code"
+  ]
+}
