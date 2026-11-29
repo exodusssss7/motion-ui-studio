@@ -20,7 +20,7 @@ Motion UI Studio is a small browser tool for building mobile screens out of part
 No sign-up. No install. No server. It runs entirely in your browser.
 
 <p align="center">
-  <a href="docs/demo.mp4"><img src="docs/demo.gif" alt="Motion UI Studio demo" width="760" /></a>
+  <a href="https://github.com/exodusssss7/motion-ui-studio/raw/main/docs/demo.mp4"><img src="docs/demo.gif" alt="Motion UI Studio demo" width="760" /></a>
 </p>
 
 <p align="center">
